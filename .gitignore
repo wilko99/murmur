@@ -1,0 +1,13 @@
+# Swift Package Manager build output
+.build/
+.swiftpm/
+
+# Built app (made by build.sh)
+build/
+
+# macOS
+.DS_Store
+
+# Xcode
+xcuserdata/
+DerivedData/
